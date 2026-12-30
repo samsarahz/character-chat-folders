@@ -1,0 +1,34 @@
+.ecg-toolbar { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
+.ecg-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.ecg-status, .ecg-count { opacity: .68; font-size: .85em; }
+.ecg-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.ecg-controls .ecg-search { flex: 1 1 180px; width: auto; min-width: 0; margin: 0; }
+.ecg-controls .ecg-sort { flex: 0 1 120px; width: auto; margin: 0; }
+.ecg-button { width: auto; margin: 0; white-space: nowrap; font-size: .85em; }
+.ecg-empty { padding: 10px; opacity: .7; }
+.ecg-empty[hidden] { display: none; }
+.welcomePanel .recentChatList.ecg-grouped { gap: 9px; }
+.ecg-group { min-width: 0; width: 100%; border: 1px solid var(--SmartThemeBorderColor); border-radius: 12px; overflow: hidden; background: var(--SmartThemeBotMesBlurTintColor); }
+.ecg-summary { display: flex; align-items: center; gap: 10px; padding: 12px; list-style: none; cursor: pointer; user-select: none; }
+.ecg-summary::-webkit-details-marker { display: none; }
+.ecg-summary:hover { background: var(--white10a); }
+.ecg-summary:focus-visible, .ecg-button:focus-visible { outline: 2px solid var(--SmartThemeQuoteColor); outline-offset: -2px; }
+.ecg-chevron { font-size: 1.6em; line-height: 1; width: .6em; flex-shrink: 0; text-align: center; transition: transform .15s; }
+.ecg-group[open] > .ecg-summary .ecg-chevron { transform: rotate(90deg); }
+.ecg-avatar { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.ecg-title { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
+.ecg-name { min-width: 0; overflow-wrap: anywhere; }
+.ecg-card-label { font-size: .75em; opacity: .68; overflow-wrap: anywhere; }
+.ecg-count { white-space: nowrap; flex-shrink: 0; }
+.ecg-rows { display: flex; flex-direction: column; gap: 5px; padding: 0 8px 8px; }
+.ecg-group:not([open]) > .ecg-rows { display: none; }
+.welcomePanel .ecg-grouped .recentChat.hidden { display: flex; visibility: visible !important; }
+.welcomePanel .ecg-grouped > .showMoreChats { display: none; }
+.welcomePanel .ecg-grouped .ecg-filtered { display: none !important; }
+body.hideChatAvatars .ecg-avatar { display: none; }
+@media (max-width: 600px) {
+    .ecg-summary { padding: 10px; gap: 8px; }
+    .ecg-controls .ecg-search { flex-basis: 100%; }
+    .ecg-rows { padding: 0 4px 4px; }
+}
+@media (prefers-reduced-motion: reduce) { .ecg-chevron { transition: none; } }
